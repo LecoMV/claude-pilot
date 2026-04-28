@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/lecomv-claude-pilot-badge.png)](https://mseep.ai/app/lecomv-claude-pilot)
+
 # Claude Pilot
 
 Professional session control for Claude Code - manage profiles, monitor resources, and orchestrate workflows.
